@@ -1,10 +1,10 @@
 # Standoff 2 — IL2CPP Dump
 
-![version](https://img.shields.io/badge/game-1.1%2B-orange)
+![version](https://img.shields.io/badge/game-1.1.0-orange)
 ![platform](https://img.shields.io/badge/platform-Android%20arm64-green)
 ![metadata](https://img.shields.io/badge/metadata-v31-blue)
 
-IL2CPP-дамп Standoff 2 для Android (arm64-v8a), версия игры **1.1+**.
+IL2CPP-дамп Standoff 2 для Android (arm64-v8a), версия игры **1.1.0**.
 
 ## Содержимое
 
