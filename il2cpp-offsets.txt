@@ -1,0 +1,10 @@
+name	offset
+Il2CppClass.name	0x60
+Il2CppClass.namespaze	0x48
+Il2CppClass.parent	0xE8
+Il2CppClass.static_fields	0x118
+Il2CppClass.thread_static_fields_offset	0x100
+FieldInfo.name	0x8
+FieldInfo.type	0x18
+FieldInfo.parent	0x0
+FieldInfo.offset	0x10
